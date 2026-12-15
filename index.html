@@ -64,7 +64,7 @@ r:[0,0,0,0,0,0,0,0,5,10,10,10,10,10,10,5,-5,0,0,0,0,0,0,-5,-5,0,0,0,0,0,0,-5,-5,
 q:[-20,-10,-10,-5,-5,-10,-10,-20,-10,0,0,0,0,0,0,-10,-10,0,5,5,5,5,0,-10,-5,0,5,5,5,5,0,-5,0,0,5,5,5,5,0,-5,-10,5,5,5,5,5,0,-10,-10,0,5,0,0,0,0,-10,-20,-10,-10,-5,-5,-10,-10,-20],
 k:[-30,-40,-40,-50,-50,-40,-40,-30,-30,-40,-40,-50,-50,-40,-40,-30,-30,-40,-40,-50,-50,-40,-40,-30,-30,-40,-40,-50,-50,-40,-40,-30,-20,-30,-30,-40,-40,-30,-30,-20,-10,-20,-20,-20,-20,-20,-20,-10,20,20,0,0,0,0,20,20,20,30,10,0,0,10,30,20]};
 var START="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR";
-function newBoard(){var b=[],rows=START.split("/");for(var r=0;r<8;r++){var row=rows[r];for(var k=0;k<row.length;k++){var c=row.charAt(k);if(c>="1"&&c<="8"){for(var j=0;j<+c;j++)b.push(null);}else b.push(c);}}return b;}}return b;}
+function newBoard(){var b=[],rows=START.split("/");for(var r=0;r<8;r++){var row=rows[r];for(var k=0;k<row.length;k++){var c=row.charAt(k);if(c>="1"&&c<="8"){for(var j=0;j<+c;j++)b.push(null);}else b.push(c);}}return b;}
 function freshState(){return {b:newBoard(),w:true,cast:{K:1,Q:1,k:1,q:1},ep:-1};}
 function isW(c){return c==='P'||c==='N'||c==='B'||c==='R'||c==='Q'||c==='K';}
 function sqName(i){return "abcdefgh".charAt(i%8)+(8-((i/8)|0));}
